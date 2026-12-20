@@ -13,6 +13,6 @@ Right now I handle all the UI/logo design, project setup, and hardware testing s
 - **[Olympic-Stadium-RePort](https://github.com/leoogri/Olympic-Stadium-RePort)** — Multi-event sports launcher & online hub.
 
 ### Want to Help Make This Real?
-- **Devs with a PC (`C++`, `C#`, `OpenGL ES / Vulkan`, `PS3 DNS`):** Jump into any repo or open an issue to help build and compile the first `.apk` and `.exe` releases.
+- **Devs with a PC (`C++`, `C#`, `OpenGL ES / Vulkan`, `PS3 DNS`):** Jump into any repo or open an issue to help build and compile the first `.apk` and `.exe` releases. See [CONTRIBUTING.md](CONTRIBUTING.md) for the collaboration tracks (PS3 Custom DNS, PC Legacy Launcher, Android ARM64).
 - **Artists & Community:** Join our Discord server to share 4D skins, textures, or help test future builds: **[Join RePort Hub on Discord](https://discord.gg/uAjXx9x23)**
 - 
